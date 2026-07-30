@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# model checkpoints (large, regenerable via src/train.py)
+checkpoints/
+
+scope.md
